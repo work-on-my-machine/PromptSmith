@@ -1,0 +1,14 @@
+[
+  {"query": "Write a friendly email to a client explaining that a project deadline moved and propose a new date.", "domain": "writing", "relevant_ids": ["writing_audience_outcome", "writing_tone_voice", "writing_format_length", "writing_constraints"]},
+  {"query": "Rewrite this draft to be clearer without changing any facts or meaning.", "domain": "writing", "relevant_ids": ["writing_revision", "writing_context", "writing_success_check"]},
+  {"query": "Create an article outline for new managers with a practical, encouraging tone.", "domain": "writing", "relevant_ids": ["writing_structure", "writing_audience_outcome", "writing_tone_voice", "writing_format_length"]},
+  {"query": "Summarize a report and cite every factual claim using the supplied source text.", "domain": "writing", "relevant_ids": ["writing_research", "writing_context", "writing_format_length", "writing_success_check"]},
+  {"query": "Brainstorm several different campaign concepts for a nonprofit fundraising drive.", "domain": "writing", "relevant_ids": ["writing_idea_generation", "writing_audience_outcome", "writing_constraints"]},
+  {"query": "Fix a crash that happens when the API receives an empty list; I can provide logs and steps.", "domain": "coding", "relevant_ids": ["coding_problem_repro", "coding_acceptance_criteria", "coding_tests"]},
+  {"query": "Add an endpoint and define the JSON input, response fields, and error codes.", "domain": "coding", "relevant_ids": ["coding_api_contract", "coding_acceptance_criteria", "coding_output_contract"]},
+  {"query": "Implement a feature in an existing React repository and follow its established patterns.", "domain": "coding", "relevant_ids": ["coding_environment", "coding_scope", "coding_code_review"]},
+  {"query": "Refactor a slow database request and prove the optimization against a stated workload.", "domain": "coding", "relevant_ids": ["coding_performance", "coding_scope", "coding_tests"]},
+  {"query": "Change the database schema while keeping existing user records safe and reversible.", "domain": "coding", "relevant_ids": ["coding_migrations", "coding_acceptance_criteria", "coding_tests"]},
+  {"query": "Review a login change for unsafe handling of credentials and untrusted input.", "domain": "coding", "relevant_ids": ["coding_security", "coding_code_review", "coding_tests"]},
+  {"query": "Add a third-party package to the project and explain the setup and maintenance tradeoffs.", "domain": "coding", "relevant_ids": ["coding_dependencies", "coding_environment", "coding_output_contract"]}
+]

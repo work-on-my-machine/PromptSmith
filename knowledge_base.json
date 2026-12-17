@@ -1,0 +1,178 @@
+[
+  {
+    "id": "writing_audience_outcome",
+    "domain": "writing",
+    "title": "Audience and outcome",
+    "category": "briefing",
+    "source": "PromptSmith writing playbook",
+    "text": "State who the writing is for and what the reader should understand, feel, or do afterward. When the audience or outcome is missing, ask a concise question or leave a clearly marked placeholder instead of guessing."
+  },
+  {
+    "id": "writing_context",
+    "domain": "writing",
+    "title": "Context and source material",
+    "category": "briefing",
+    "source": "PromptSmith writing playbook",
+    "text": "Provide the relevant background, facts, names, and source material the writer may rely on. Separate confirmed facts from assumptions. Do not invent facts, quotes, statistics, or citations; flag information that needs verification."
+  },
+  {
+    "id": "writing_tone_voice",
+    "domain": "writing",
+    "title": "Tone and voice",
+    "category": "style",
+    "source": "PromptSmith writing playbook",
+    "text": "Describe tone with concrete traits such as warm, direct, formal, or playful, and provide a sample when voice matching matters. Avoid vague directions like 'make it good.' Preserve the user's meaning and do not imitate a living author."
+  },
+  {
+    "id": "writing_format_length",
+    "domain": "writing",
+    "title": "Format and length",
+    "category": "output",
+    "source": "PromptSmith writing playbook",
+    "text": "Specify the deliverable, structure, and approximate length: for example, an email with a subject line and three short paragraphs, or a 700-word article with headings. Define formatting requirements explicitly."
+  },
+  {
+    "id": "writing_constraints",
+    "domain": "writing",
+    "title": "Constraints and must-include details",
+    "category": "briefing",
+    "source": "PromptSmith writing playbook",
+    "text": "List required points, prohibited content, deadlines, terminology, and any legal or brand constraints. Distinguish hard requirements from preferences and explain how to handle tradeoffs."
+  },
+  {
+    "id": "writing_revision",
+    "domain": "writing",
+    "title": "Revision scope",
+    "category": "editing",
+    "source": "PromptSmith writing playbook",
+    "text": "For editing requests, state whether to correct grammar only, improve clarity, reorganize, or rewrite. Preserve facts and intended meaning. Ask for the revised text and a short change summary when that helps review."
+  },
+  {
+    "id": "writing_structure",
+    "domain": "writing",
+    "title": "Structure for longer writing",
+    "category": "output",
+    "source": "PromptSmith writing playbook",
+    "text": "For long-form writing, request a clear central message, logical sections, useful transitions, and a conclusion that follows from the evidence. Ask for an outline first when the direction is uncertain or the draft is substantial."
+  },
+  {
+    "id": "writing_research",
+    "domain": "writing",
+    "title": "Research and uncertainty",
+    "category": "accuracy",
+    "source": "PromptSmith writing playbook",
+    "text": "When a task involves research or current facts, specify acceptable sources and require links or citations for verifiable claims. Ask the model to mark uncertainty and distinguish sourced facts from interpretation."
+  },
+  {
+    "id": "writing_success_check",
+    "domain": "writing",
+    "title": "Review against a brief",
+    "category": "quality",
+    "source": "PromptSmith writing playbook",
+    "text": "Define success in observable terms, such as matching the audience, including all required points, staying within the length, and using the requested format. Ask for a final check against those criteria before presenting the draft."
+  },
+  {
+    "id": "writing_idea_generation",
+    "domain": "writing",
+    "title": "Brainstorming options",
+    "category": "ideation",
+    "source": "PromptSmith writing playbook",
+    "text": "For ideation, state the number and variety of options, the evaluation criteria, and whether to include short rationales. Encourage distinct directions rather than minor rewordings, then recommend a shortlist against the user's goal."
+  },
+  {
+    "id": "coding_environment",
+    "domain": "coding",
+    "title": "Repository and environment context",
+    "category": "context",
+    "source": "PromptSmith coding playbook",
+    "text": "Provide the relevant repository structure, language and framework versions, operating environment, and existing conventions. Ask the coding assistant to inspect the relevant files before proposing changes and to respect established patterns."
+  },
+  {
+    "id": "coding_problem_repro",
+    "domain": "coding",
+    "title": "Reproducible bug reports",
+    "category": "debugging",
+    "source": "PromptSmith coding playbook",
+    "text": "For a bug, provide expected behavior, actual behavior, exact reproduction steps, a minimal input, and the full error or logs. Ask for a diagnosis tied to evidence, then a focused fix and an explanation of its effect."
+  },
+  {
+    "id": "coding_acceptance_criteria",
+    "domain": "coding",
+    "title": "Acceptance criteria",
+    "category": "requirements",
+    "source": "PromptSmith coding playbook",
+    "text": "Turn a feature request into observable acceptance criteria: inputs, outputs, edge cases, error behavior, and compatibility expectations. Resolve ambiguity with questions or explicit assumptions before expanding scope."
+  },
+  {
+    "id": "coding_scope",
+    "domain": "coding",
+    "title": "Small, reviewable changes",
+    "category": "implementation",
+    "source": "PromptSmith coding playbook",
+    "text": "Ask for the smallest change that satisfies the requirements. Preserve public interfaces unless asked to change them, avoid unrelated refactors, and explain any necessary migration or compatibility impact."
+  },
+  {
+    "id": "coding_tests",
+    "domain": "coding",
+    "title": "Verification plan",
+    "category": "quality",
+    "source": "PromptSmith coding playbook",
+    "text": "State how the change should be verified: relevant unit or integration checks, reproducible manual steps, and expected results. If checks cannot run, say why and identify the remaining uncertainty."
+  },
+  {
+    "id": "coding_code_review",
+    "domain": "coding",
+    "title": "Implementation review",
+    "category": "quality",
+    "source": "PromptSmith coding playbook",
+    "text": "Ask the coding assistant to review its change for correctness, error handling, edge cases, security, and consistency with the repository. Request a concise summary of changed files and any assumptions."
+  },
+  {
+    "id": "coding_security",
+    "domain": "coding",
+    "title": "Security and sensitive data",
+    "category": "security",
+    "source": "PromptSmith coding playbook",
+    "text": "Call out trust boundaries, authentication, authorization, validation, and sensitive data relevant to the task. Do not place secrets in source code or logs. Ask for safe defaults and explicit treatment of untrusted input."
+  },
+  {
+    "id": "coding_api_contract",
+    "domain": "coding",
+    "title": "API and data contracts",
+    "category": "design",
+    "source": "PromptSmith coding playbook",
+    "text": "For APIs and data models, specify request and response shapes, required and optional fields, validation rules, status or error behavior, and backward compatibility. Include an example payload when it clarifies the contract."
+  },
+  {
+    "id": "coding_performance",
+    "domain": "coding",
+    "title": "Performance constraints",
+    "category": "design",
+    "source": "PromptSmith coding playbook",
+    "text": "If performance matters, state the workload, latency or memory target, and measurement method. Ask for a measured or reasoned approach and avoid speculative optimization unrelated to the stated bottleneck."
+  },
+  {
+    "id": "coding_output_contract",
+    "domain": "coding",
+    "title": "Code response format",
+    "category": "output",
+    "source": "PromptSmith coding playbook",
+    "text": "Specify whether the coding assistant should edit files, provide a patch, or explain an approach. Ask for changed file paths, key decisions, commands run, and any limitations in a concise final summary."
+  },
+  {
+    "id": "coding_dependencies",
+    "domain": "coding",
+    "title": "Dependency discipline",
+    "category": "implementation",
+    "source": "PromptSmith coding playbook",
+    "text": "State whether new dependencies are acceptable. Prefer existing project dependencies when practical, and explain the need, maintenance cost, and setup impact of any dependency added."
+  },
+  {
+    "id": "coding_migrations",
+    "domain": "coding",
+    "title": "Database and schema migrations",
+    "category": "implementation",
+    "source": "PromptSmith coding playbook",
+    "text": "For schema changes, specify migration direction, existing data handling, rollback expectations, and compatibility during deployment. Preserve data unless deletion or transformation is explicitly required."
+  }
+]
